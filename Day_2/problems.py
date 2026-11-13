@@ -62,9 +62,9 @@ print(a != b)
 # c = "6"
 # d = -2
 # e = "m"
-# print(b == c)  
-# print(c == e)  
-# print(a >= c)  
-# print(d <= a)  
+# # print(b == c)  
+# # print(c == e)  
+# # # print(a >= c)  
+# # print(d <= a)  
 # print(b != c)
 # print(3.0 == 3) 
